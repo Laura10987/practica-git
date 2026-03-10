@@ -1,0 +1,4 @@
+Hola amigo
+Me caes mal
+2 4 6 8 10 
+Contraseña incorrecta

@@ -1,0 +1,8 @@
+[General]
+SystemInstallDate=2026-01-19
+
+[KickerRunnerManager]
+LaunchCounts=1 krunner_systemsettings_kcm_keys,11 exec:///usr/bin/konsole
+
+[KickerRunnerManager][History]
+47c3da27-1f98-46c4-844e-122fc2827df3=at,k,K,cmd

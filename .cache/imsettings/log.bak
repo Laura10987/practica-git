@@ -1,0 +1,64 @@
+[         2.776522]: GLib-GIO[1217]: DEBUG: _g_io_module_get_default: Found default implementation dconf (DConfSettingsBackend) for ‘gsettings-backend’
+imsettings information
+==========================
+XINPUTRC: /etc/X11/xinit/xinput.d//none.conf
+	  Fichero: /etc/X11/xinit/xinput.d//none.conf
+	  Tamaño: 184       	Bloques: 8          Bloque E/S: 4096   fichero regular
+	Device: 0,36	Inode: 2502        Links: 1
+	Acceso: (0644/-rw-r--r--)  Uid: (    0/    root)   Gid: (    0/    root)
+	Contexto: system_u:object_r:bin_t:s0
+	      Acceso: 2026-03-09 11:34:02.742993220 -0600
+	Modificación: 2025-07-23 18:00:00.000000000 -0600
+	      Cambio: 2026-01-19 05:56:04.833282352 -0600
+	    Creación: 2026-01-19 05:56:04.833188804 -0600
+Is DBus enabled: yes
+Is imsettings enabled: yes
+Is GTK+ supported: yes
+Is Qt supported: yes
+Is Action needed: no
+DESKTOP: KDE-wayland
+GUESS_DESKTOP: $XDG_SESSION_TYPE
+DISABLE_IMSETTINGS: 
+IMSETTINGS_DISABLE_DESKTOP_CHECK: 
+DBUS_SESSION_BUS_ADDRESS: unix:path=/run/user/1000/bus
+GTK_IM_MODULE: 
+QT_IM_MODULE: 
+XMODIFIERS: @im=none
+IMSETTINGS_MODULE: none
+IMSETTINGS_INTEGRATE_DESKTOP: yes
+IMSETTINGS_DISABLE_SYS_XINPUTRC: no
+IMSETTINGS_DISABLE_USER_XINPUTRC: no
+IMSETTINGS_IGNORE_SESSION: *-wayland,GNOME
+
+No action required
+
+[        14.240346]: IMSettings-Daemon[1217]: WARNING **: Child process exited with code 1
+
+[        14.317786]: IMSettings-Daemon[1217]: WARNING **: Unable to open X Display. Input Method may not work.
+[        14.359093]: libnotify[1217]: DEBUG: SNAP app: (null)
+[        16.093015]: IMSettings-Daemon[2048]: INFO: Starting imsettings-daemon...
+[        16.093195]: IMSettings-Daemon[2048]: INFO:   [HOME=/home/ludavalos/.config/imsettings]
+[        16.093269]: IMSettings-Daemon[2048]: INFO:   [XINPUTRCDIR=/etc/X11/xinit/]
+[        16.093340]: IMSettings-Daemon[2048]: INFO:   [XINPUTDIR=/etc/X11/xinit/xinput.d/]
+
+[        16.127794]: IMSettings-Daemon[2048]: INFO:   [MODULEDIR=/usr/lib64/imsettings]
+
+[        16.128008]: IMSettings-Daemon[2048]: INFO:   [MODULES=gsettings]
+
+[        16.304616]: IMSettings-Daemon[2048]: INFO: X Display is available
+[        30.660669]: IMSettings-Daemon[1217]: INFO: Unloading imesttings module: gsettings
+[        30.663714]: IMSettings-Daemon[1217]: INFO: imsettings-daemon is shut down.
+[        11.622687]: libnotify[2048]: DEBUG: SNAP app: (null)
+[        12.520728]: IMSettings-Daemon[2048]: INFO: Unloading imesttings module: gsettings
+[        12.629112]: IMSettings-Daemon[2048]: INFO: imsettings-daemon is shut down.
+[         4.973507]: IMSettings-Daemon[1218]: INFO: Starting imsettings-daemon...
+[         4.975556]: IMSettings-Daemon[1218]: INFO:   [HOME=/home/ludavalos/.config/imsettings]
+[         4.975631]: IMSettings-Daemon[1218]: INFO:   [XINPUTRCDIR=/etc/X11/xinit/]
+[         4.975692]: IMSettings-Daemon[1218]: INFO:   [XINPUTDIR=/etc/X11/xinit/xinput.d/]
+
+[         4.975753]: IMSettings-Daemon[1218]: INFO:   [MODULEDIR=/usr/lib64/imsettings]
+
+[         4.975815]: IMSettings-Daemon[1218]: INFO:   [MODULES=gsettings]
+
+
+[         4.990579]: IMSettings-Daemon[1218]: WARNING **: Child process exited with code 1

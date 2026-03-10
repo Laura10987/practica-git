@@ -1,0 +1,48 @@
+{
+    "$fdo_created": "1768847171",
+    "$fdo_modified": "1772507110",
+    "Network Management/{4244040c-8c5f-4eb2-9726-45a7e562e0a1};802-11-wireless-security": {
+        "$fdo_created": "1769528436",
+        "$fdo_mime_type": "text/plain",
+        "$fdo_modified": "1769528436",
+        "attributes": {
+            "server": "Network Management",
+            "type": "map",
+            "user": "{4244040c-8c5f-4eb2-9726-45a7e562e0a1};802-11-wireless-security",
+            "xdg:schema": "org.qt.keychain"
+        }
+    },
+    "Network Management/{a4652ebe-7574-4f79-92b1-0ca5a543c297};802-11-wireless-security": {
+        "$fdo_created": "1768847309",
+        "$fdo_mime_type": "text/plain",
+        "$fdo_modified": "1768847309",
+        "attributes": {
+            "server": "Network Management",
+            "type": "map",
+            "user": "{a4652ebe-7574-4f79-92b1-0ca5a543c297};802-11-wireless-security",
+            "xdg:schema": "org.qt.keychain"
+        }
+    },
+    "Network Management/{ba299955-29ab-4964-8db4-68c959263683};802-11-wireless-security": {
+        "$fdo_created": "1772507110",
+        "$fdo_mime_type": "text/plain",
+        "$fdo_modified": "1772507110",
+        "attributes": {
+            "server": "Network Management",
+            "type": "map",
+            "user": "{ba299955-29ab-4964-8db4-68c959263683};802-11-wireless-security",
+            "xdg:schema": "org.qt.keychain"
+        }
+    },
+    "Network Management/{f41e60e5-3b67-4e48-834c-cc253e9ca62d};802-11-wireless-security": {
+        "$fdo_created": "1769528531",
+        "$fdo_mime_type": "text/plain",
+        "$fdo_modified": "1769528531",
+        "attributes": {
+            "server": "Network Management",
+            "type": "map",
+            "user": "{f41e60e5-3b67-4e48-834c-cc253e9ca62d};802-11-wireless-security",
+            "xdg:schema": "org.qt.keychain"
+        }
+    }
+}

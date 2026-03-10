@@ -1,0 +1,16 @@
+{"timestamp":869806,"category":"session_restore","name":"backup_can_be_loaded_session_file","extra":{"glean_timestamp":"1773157960411","loadfail_reason":"N/A","path_key":"clean","can_load":"true"}}
+{"timestamp":869806,"category":"session_restore","name":"backup_can_be_loaded_session_file","extra":{"path_key":"clean","loadfail_reason":"N/A","glean_timestamp":"1773157960412","can_load":"true"}}
+{"timestamp":869815,"category":"session_restore","name":"shutdown_success_session_startup","extra":{"shutdown_reason":"N/A","glean_timestamp":"1773157960420","shutdown_ok":"false"}}
+{"timestamp":871205,"category":"webcompatreporting","name":"reason_dropdown","extra":{"glean_timestamp":"1773157961811","setting":"required"}}
+{"timestamp":871917,"category":"nimbus_events","name":"startup_database_consistency","extra":{"db_active_count":"19","primary":"database","glean_timestamp":"1773157962522","store_active_count":"19","total_db_count":"27","total_store_count":"27","trigger":"startup"}}
+{"timestamp":872033,"category":"jsonfile","name":"load_autofillprofiles","extra":{"glean_timestamp":"1773157962639","value":"error_notfounderror"}}
+{"timestamp":873030,"category":"containers","name":"container_profile_loaded","extra":{"containers":"4","glean_timestamp":"1773157963635"}}
+{"timestamp":873395,"category":"upgrade_dialog","name":"trigger_reason","extra":{"glean_timestamp":"1773157964001","value":"not-major"}}
+{"timestamp":879046,"category":"doh","name":"state_rollback","extra":{"glean_timestamp":"1773157969651","value":"null"}}
+{"timestamp":879130,"category":"normandy","name":"unenroll_nimbus_experiment","extra":{"branch":"control","value":"disable-enrollment-status-telemetry-for-firefox-desktop-via-nimbustelemetry","glean_timestamp":"1773157969735","reason":"recipe-not-seen"}}
+{"timestamp":879130,"category":"nimbus_events","name":"unenrollment","extra":{"branch":"control","reason":"recipe-not-seen","glean_timestamp":"1773157969735","experiment":"disable-enrollment-status-telemetry-for-firefox-desktop-via-nimbustelemetry"}}
+{"timestamp":880391,"category":"nimbus_events","name":"is_ready","extra":{"glean_timestamp":"1773157970997"}}
+{"timestamp":881094,"category":"nimbus_events","name":"database_write","extra":{"success":"true","glean_timestamp":"1773157971699"}}
+{"timestamp":2006392,"category":"translations.panel","name":"open","extra":{"flow_id":"ba636eee-f2e9-46ef-b011-2454a0105251","document_language":"en","view_name":"defaultView","opened_from":"translationsButton","auto_show":"true","glean_timestamp":"1773159096997"}}
+{"timestamp":2009860,"category":"translations.panel","name":"cancel_button","extra":{"flow_id":"ba636eee-f2e9-46ef-b011-2454a0105251","glean_timestamp":"1773159100466"}}
+{"timestamp":2009875,"category":"translations.panel","name":"close","extra":{"glean_timestamp":"1773159100481","flow_id":"ba636eee-f2e9-46ef-b011-2454a0105251"}}

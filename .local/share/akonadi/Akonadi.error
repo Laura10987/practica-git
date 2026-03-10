@@ -1,0 +1,54 @@
+2026-03-10T09:39:26 [INFO ] org.kde.pim.akonadiserver: Starting up the Akonadi Server...
+2026-03-10T09:39:27 [INFO ] org.kde.pim.akonadiserv2026-03-10T09:39:37 [INFO ] org.kde.pim.akonadicontrol: Akonadi server is now operational.
+lizer done
+2026-03-10T09:39:28 [WARN ] default: Connecting to deprecated signal QDBusConnectionInterface::serviceOwnerChanged(QString,QString,QString)
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: New notification connection (registered as Akonadi::Server::NotificationSubscriber(0x7fb99c002450) )
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: New notification connection (registered as Akonadi::Server::NotificationSubscriber(0x7fb99c00e4f0) )
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: New notification connection (registered as Akonadi::Server::NotificationSubscriber(0x7fb99c022380) )
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: Subscriber Akonadi::Server::NotificationSubscriber(0x7fb99c002450) identified as "AgentBaseChangeRecorder - 94779339400896"
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: Subscriber Akonadi::Server::NotificationSubscriber(0x7fb99c00e4f0) identified as "AgentBaseChangeRecorder - 94212622510064"
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: New notification connection (registered as Akonadi::Server::NotificationSubscriber(0x7fb99c024db0) )
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: New notification connection (registered as Akonadi::Server::NotificationSubscriber(0x7fb99c045f60) )
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: Subscriber Akonadi::Server::NotificationSubscriber(0x7fb99c022380) identified as "AgentBaseChangeRecorder - 94473831571456"
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: New notification connection (registered as Akonadi::Server::NotificationSubscriber(0x7fb99c05e5f0) )
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: New notification connection (registered as Akonadi::Server::NotificationSubscriber(0x7fb99c05bff0) )
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: New notification connection (registered as Akonadi::Server::NotificationSubscriber(0x7fb99c05d2f0) )
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: New notification connection (registered as Akonadi::Server::NotificationSubscriber(0x7fb99c088340) )
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: New notification connection (registered as Akonadi::Server::NotificationSubscriber(0x7fb99c089910) )
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: New notification connection (registered as Akonadi::Server::NotificationSubscriber(0x7fb99c09ad80) )
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: New notification connection (registered as Akonadi::Server::NotificationSubscriber(0x7fb99c09c250) )
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: New notification connection (registered as Akonadi::Server::NotificationSubscriber(0x7fb99c0ad720) )
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: Subscriber Akonadi::Server::NotificationSubscriber(0x7fb99c024db0) identified as "AgentBaseChangeRecorder - 94595361142032"
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: Subscriber Akonadi::Server::NotificationSubscriber(0x7fb99c045f60) identified as "AgentBaseChangeRecorder - 93984501599200"
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: New notification connection (registered as Akonadi::Server::NotificationSubscriber(0x7fb99c0c7c60) )
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: New notification connection (registered as Akonadi::Server::NotificationSubscriber(0x7fb99c0d1970) )
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: New notification connection (registered as Akonadi::Server::NotificationSubscriber(0x7fb99c0d2c40) )
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: Subscriber Akonadi::Server::NotificationSubscriber(0x7fb99c05e5f0) identified as "akonadi_birthdays_resource - 93984501830976"
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: Subscriber Akonadi::Server::NotificationSubscriber(0x7fb99c05bff0) identified as "AgentBaseChangeRecorder - 94593068314448"
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: Subscriber Akonadi::Server::NotificationSubscriber(0x7fb99c05d2f0) identified as "akonadi_maildispatcher_agent - 94593068325792"
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: Subscriber Akonadi::Server::NotificationSubscriber(0x7fb99c088340) identified as "AgentBaseChangeRecorder - 93966629263856"
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: Subscriber Akonadi::Server::NotificationSubscriber(0x7fb99c089910) identified as "SpecialCollectionsMonitor - 94593068337248"
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: Subscriber Akonadi::Server::NotificationSubscriber(0x7fb99c09ad80) identified as "AgentBaseChangeRecorder - 94427407477440"
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: Subscriber Akonadi::Server::NotificationSubscriber(0x7fb99c09c250) identified as "AgentBaseChangeRecorder - 94617475879072"
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: Subscriber Akonadi::Server::NotificationSubscriber(0x7fb99c0ad720) identified as "AgentBaseChangeRecorder - 94383252049984"
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: Subscriber Akonadi::Server::NotificationSubscriber(0x7fb99c0c7c60) identified as "UnifiedMailboxChangeRecorder - 140726393038528"
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: Subscriber Akonadi::Server::NotificationSubscriber(0x7fb99c0d2c40) identified as "AgentBaseChangeRecorder - 94130827793184"
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: Subscriber Akonadi::Server::NotificationSubscriber(0x7fb99c0d1970) identified as "ETMCalendarMonitor - 93841578889088"
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: New notification connection (registered as Akonadi::Server::NotificationSubscriber(0x7fb99c153720) )
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: New notification connection (registered as Akonadi::Server::NotificationSubscriber(0x7fb99c154f10) )
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: New notification connection (registered as Akonadi::Server::NotificationSubscriber(0x7fb99c156090) )
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: Subscriber Akonadi::Server::NotificationSubscriber(0x7fb99c153720) identified as "AgentBaseChangeRecorder - 94530341651392"
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: Subscriber Akonadi::Server::NotificationSubscriber(0x7fb99c154f10) identified as "Archive Mail Kernel ETM - 94530341728976"
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: Subscriber Akonadi::Server::NotificationSubscriber(0x7fb99c156090) identified as "ArchiveMailCollectionMonitor - 94530339167120"
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: New notification connection (registered as Akonadi::Server::NotificationSubscriber(0x7fb99c193270) )
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: New notification connection (registered as Akonadi::Server::NotificationSubscriber(0x7fb99c194170) )
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: New notification connection (registered as Akonadi::Server::NotificationSubscriber(0x7fb99c1ba450) )
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: New notification connection (registered as Akonadi::Server::NotificationSubscriber(0x7fb99c1c5d60) )
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: Subscriber Akonadi::Server::NotificationSubscriber(0x7fb99c193270) identified as "AgentBaseChangeRecorder - 93882594700864"
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: Subscriber Akonadi::Server::NotificationSubscriber(0x7fb99c194170) identified as "MailFilter Kernel ETM - 93882595085168"
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: New notification connection (registered as Akonadi::Server::NotificationSubscriber(0x7fb99c1e8da0) )
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: Subscriber Akonadi::Server::NotificationSubscriber(0x7fb99c1ba450) identified as "MailFilterCollectionMonitor - 93882594728736"
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: Subscriber Akonadi::Server::NotificationSubscriber(0x7fb99c1c5d60) identified as "MailFilterItemMonitor - 93882594845584"
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: Subscriber Akonadi::Server::NotificationSubscriber(0x7fb99c1e8da0) identified as "SpecialCollectionsMonitor - 93882594813760"
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: New notification connection (registered as Akonadi::Server::NotificationSubscriber(0x7fb99c215890) )
+2026-03-10T09:39:38 [INFO ] org.kde.pim.akonadiserver: Subscriber Akonadi::Server::NotificationSubscriber(0x7fb99c215890) identified as "AgentBaseChangeRecorder - 94438719859456"
